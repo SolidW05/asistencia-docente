@@ -2,6 +2,7 @@ name: metodologia-geocercas
 services:
   db:
     image: postgis/postgis:16-3.5@sha256:94146ac37bc61e2322f88016056c5920729cb8c64c8542ed590af8fc2abdac07
+    platform: linux/amd64
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-asistencia}
       POSTGRES_USER: ${POSTGRES_USER:-asistencia}
